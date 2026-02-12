@@ -33,6 +33,7 @@ function Pokedex() {
                 pokemon_name: response.data.name,
                 pokemon_image: response.data.sprites.front_default,
                 pokemon_type: response.data.types[0].type.name,
+                pokemon_type2: response.data.types[1]?.type.name,
                 pokemon_id: response.data.id
             });
         } catch (error) {
@@ -48,7 +49,7 @@ function Pokedex() {
             <div className="text-black">
             <h3>Buscador de pokemones</h3>
             <form onSubmit={searchPokemon}>
-                <input className="rounded-md text-black"
+                <input className="rounded-sm text-black bg-[#d6c572] p-1"
                     value={search}
                     onChange={e => setSearch(e.target.value)}
                     placeholder="Blaziken"
@@ -60,9 +61,9 @@ function Pokedex() {
 
             {pokemonFound && (
                 <div className="pokemon-card new-find">
-                    <img src={pokemonFound.pokemon_image} alt="sprite" />
+                    <img src={pokemonFound.pokemon_image} alt="sprite" className="mx-auto"/>
                     <h3>{pokemonFound.pokemon_name.toUpperCase()}</h3>
-                    <p>Tipo: {pokemonFound.pokemon_type.toUpperCase()}</p>
+                    <p>Tipo: {pokemonFound.pokemon_type.toUpperCase()} {pokemonFound.pokemon_type2}</p>
                 </div>
             )}
             </div>
