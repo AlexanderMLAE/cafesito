@@ -45,9 +45,8 @@ function Pokedex() {
 
         return (
             <>
-            <h1 className="text-black text-2xl font-bold pb-8">Bienvenido {trainer}</h1>
+            <h1 className="text-black text-2xl font-bold pt-4 pb-4">Buscador</h1>
             <div className="text-black">
-            <h3>Buscador de pokemones</h3>
             <form onSubmit={searchPokemon}>
                 <input className="rounded-sm text-black bg-[#d6c572] p-1"
                     value={search}
