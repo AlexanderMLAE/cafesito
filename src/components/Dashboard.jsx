@@ -27,13 +27,13 @@ function Dashboard() {
         <>
             <div class="flex h-screen text-black font-bold border-2 border-white">
                 <div class="hidden md:flex flex-col w-64">
-                    <div class="flex items-center justify-center h-16 bg-[#207394] border-r">
+                    <div class="flex items-center justify-center h-22 bg-[#207394] border-white border-r">
                         <span class="text-black font-bold uppercase">
-                            <img src="src/assets/charmander.gif" alt="animated charmander" />
+                            <img src="src/assets/charmander.gif" alt="animated charmander" width={80} />
                         </span>
                     </div>
-                    <div class="flex flex-col flex-1 overflow-y-auto text-black">
-                        <nav class="flex-1 px-2 py-4 bg-[#207394] border-t border-r border-black">
+                    <div class="flex flex-col flex-1 overflow-y-auto text-white border-2 border-black">
+                        <nav class="flex-1 px-2 py-4 bg-[#207394] border-t border-r border-white">
                             <a
                                 href="#"
                                 class="flex items-center px-4 py-2 hover:bg-[#084152]"
@@ -58,16 +58,23 @@ function Dashboard() {
                             >
                                 Configuracion
                             </a>
+                            <a
+                                href="#"
+                                className="absolute bottom-0 left-15 text-2xl"
+                            >
+                                Salir
+                            </a>
                         </nav>
                     </div>
                 </div>
 
                 <div class="flex flex-col flex-1 overflow-y-auto bg-[#084152] ">
-                    <div class="p-4">
-                        <div className="border-b border-white"></div>
-                        <h1 className="text-black font-bold border-b">Bienvenido Entrenador {trainer}</h1>
+                    <div>
+                        <div className="border-b border-white p-4 pt-7 pb-7 bg-[#207394]">
+                            <h1 className="text-white text-2xl">Bienvenido Entrenador {trainer}</h1>
+                        </div>
 
-                        <div className="grid grid-cols-3 gap-20 mb-25 rounded-md p-3 bg-[#cd5241]">
+                        <div className="grid grid-cols-3 gap-20 mb-25 ml-4 mr-4 mt-4 rounded-md p-3 bg-[#cd5241]">
                             <div className="rounded-md bg-[#eede7b] drop-shadow-xl/50">
                                 <h1 className="text-5xl">30</h1>
                                 Capturados
@@ -81,17 +88,20 @@ function Dashboard() {
                                 Categorias
                             </div>
                         </div>
-                        <div className="grid grid-cols-2 gap-10 rounded-md bg-[#ee8329] p-5">
-                                <div className="rounded-md bg-[#eede7b] drop-shadow-xl/50">
-                                        <Pokedex></Pokedex>
-                                </div>
-                                <div className="rounded-md bg-[#eede7b] drop-shadow-xl/50">
-                                    <h1>Mapa</h1>
-                                    <img src="src/assets/kanto.png" 
-                                    alt="mapa de kanto" 
-                                    className="p-5" />
-                                </div>
+                        <div className="grid grid-cols-2 gap-10 rounded-md bg-[#ee8329] p-5 m-3">
+                            <div className="rounded-md bg-[#dc0a2d] bg-cover drop-shadow-xl/50 p-15">
+                                <Pokedex></Pokedex>
                             </div>
+                            <div className="rounded-md bg-[#eede7b] drop-shadow-xl/50">
+                                <h1>Mapa</h1>
+                                <img src="src/assets/kanto.png"
+                                    alt="mapa de kanto"
+                                    className="p-5" />
+                                <p>Mapa de Kanto</p>
+                                <button className="bg-[#eeb45a] rounded-lg p-1 drop-shadow-lg/50">Ver Mapa completo</button>
+                            </div>
+                        </div>
+                        <h1 className="text-right pr-5 text-white" >Alexander Martinez</h1>
                     </div>
                 </div>
             </div>
