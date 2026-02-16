@@ -45,27 +45,33 @@ function Pokedex() {
 
         return (
             <>
-            <div className="text-black">
-            <form onSubmit={searchPokemon} className="">
-                <input className="rounded-sm text-black bg-[#d6c572] p-1"
-                    value={search}
-                    onChange={e => setSearch(e.target.value)}
-                    placeholder="Blaziken"
-                />
-                <button type="submit" className="">Buscar</button>
-            </form>
+            <div className="text-black bg-[#c70424] rounded-sm p-1">
+            
             {/* Resultado de la consulta de la API */}
             {searchError && <p className="error-msg">Pokemon no encontrado </p>}
 
             {pokemonFound && (
-                <div className="">
-                    <div className="bg-white py-2 px-5 rounded-md">
-                        <img src={pokemonFound.pokemon_image} alt="sprite" className="mx-auto bg-[#8db9dc] rounded-md"/>
+                <div className="border-b pb-5">
+                    <div className="bg-white py-2 px-5 rounded-md size-relative">
+                        <img src={pokemonFound.pokemon_image} alt="sprite" className="mx-auto bg-[#8db9dc] py-1 px-10 mb-1 rounded-md"/>
+                        <p className="">Tipo: {pokemonFound.pokemon_type.toUpperCase()} {pokemonFound.pokemon_type2}</p>
+                        <div className="grid grid-cols-4 gap-0 py-1 my-1 p-1">
+                            <div></div>
+                            <div className="w-2/3 h-1/4 m-1 bg-yellow-500 rounded-full size-absolute"></div>
+                            <div className="w-2/3 h-1/4 m-1 bg-black rounded-full size-absolute"></div>
+                            <div></div>
+                        </div>
                     </div>
-                    <h3 className="">{pokemonFound.pokemon_name.toUpperCase()}</h3>
-                    <p className="">Tipo: {pokemonFound.pokemon_type.toUpperCase()} {pokemonFound.pokemon_type2}</p>
                 </div>
             )}
+            <form onSubmit={searchPokemon} className="">
+                <input className="rounded-sm text-black bg-white px-1 w-1/1 mt-5"
+                    value={search}
+                    onChange={e => setSearch(e.target.value)}
+                    placeholder="Blaziken"
+                />
+                <button type="submit" className="size-fit">Buscar</button>
+            </form>
             </div>
             </>
         )

@@ -32,7 +32,7 @@ function Dashboard() {
                             <img src="src/assets/charmander.gif" alt="animated charmander" width={80} />
                         </span>
                     </div>
-                    <div class="flex flex-col flex-1 overflow-y-auto text-white border-2 border-black">
+                    <div class="flex flex-col flex-1 overflow-y-auto text-white">
                         <nav class="flex-1 px-2 py-4 bg-[#207394] border-t border-r border-white">
                             <a
                                 href="#"
@@ -88,8 +88,8 @@ function Dashboard() {
                                 Categorias
                             </div>
                         </div>
-                        <div className="grid grid-cols-2 gap-10 rounded-md bg-[#ee8329] p-5 m-3">
-                            <div className="rounded-md bg-[#dc0a2d] bg-cover drop-shadow-xl/50 p-15">
+                        <div className="grid grid-cols-2 gap-10 rounded-md bg-[#ee8329] p-5 m-3 drop-shadow-xl/50">
+                            <div className="rounded-md bg-[#dc0a2d] bg-cover drop-shadow-xl/50 p-5">
                                 <Pokedex></Pokedex>
                             </div>
                             <div className="rounded-md bg-[#eede7b] drop-shadow-xl/50">
@@ -98,7 +98,9 @@ function Dashboard() {
                                     alt="mapa de kanto"
                                     className="p-5" />
                                 <p>Mapa de Kanto</p>
-                                <button className="bg-[#eeb45a] rounded-lg p-1 drop-shadow-lg/50">Ver Mapa completo</button>
+                                <a href="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/i/71f5d2f6-e956-4945-863c-870ebd656778/d69q1vi-c8a14272-d105-40a7-b62f-5d8427495b51.png/v1/fill/w_1192,h_670,q_70,strp/kanto_map_hd_by_jaime07_d69q1vi-pre.jpg"
+                                target="_blank"
+                                className="bg-[#eeb45a] rounded-lg p-1 drop-shadow-lg/50 mb-2">Ver Mapa completo</a>
                             </div>
                         </div>
                         <h1 className="text-right pr-5 text-white" >Alexander Martinez</h1>
