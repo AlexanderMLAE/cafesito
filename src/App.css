@@ -13,9 +13,9 @@
 }
 
 body {
-  background-image: url('https://raw.githubusercontent.com/PokeAPI/sprites/refs/heads/master/sprites/pokemon/versions/generation-iii/firered-leafgreen/6.png');
+  background-image: url('src/assets/70x70.png');
   background-attachment: fixed ;
-  background-color: #121212;
+  background-color: #185070;
 }
 
 #map-container {
