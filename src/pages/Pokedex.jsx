@@ -45,24 +45,25 @@ function Pokedex() {
 
         return (
             <>
-            <h1 className="text-black text-2xl font-bold pt-4 pb-4 border">Buscador</h1>
-            <div className="text-black border">
-            <form onSubmit={searchPokemon} className="border border-white">
-                <input className="rounded-sm text-black bg-[#d6c572] p-1 border"
+            <div className="text-black">
+            <form onSubmit={searchPokemon} className="">
+                <input className="rounded-sm text-black bg-[#d6c572] p-1"
                     value={search}
                     onChange={e => setSearch(e.target.value)}
                     placeholder="Blaziken"
                 />
-                <button type="submit" className="border">Buscar</button>
+                <button type="submit" className="">Buscar</button>
             </form>
             {/* Resultado de la consulta de la API */}
             {searchError && <p className="error-msg">Pokemon no encontrado </p>}
 
             {pokemonFound && (
-                <div className="border border-white">
-                    <img src={pokemonFound.pokemon_image} alt="sprite" className="mx-auto border"/>
-                    <h3 className="border-white border">{pokemonFound.pokemon_name.toUpperCase()}</h3>
-                    <p className="border border-green-500">Tipo: {pokemonFound.pokemon_type.toUpperCase()} {pokemonFound.pokemon_type2}</p>
+                <div className="">
+                    <div className="bg-white py-2 px-5 rounded-md">
+                        <img src={pokemonFound.pokemon_image} alt="sprite" className="mx-auto bg-[#8db9dc] rounded-md"/>
+                    </div>
+                    <h3 className="">{pokemonFound.pokemon_name.toUpperCase()}</h3>
+                    <p className="">Tipo: {pokemonFound.pokemon_type.toUpperCase()} {pokemonFound.pokemon_type2}</p>
                 </div>
             )}
             </div>

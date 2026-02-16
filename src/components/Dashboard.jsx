@@ -32,7 +32,7 @@ function Dashboard() {
                             <img src="src/assets/charmander.gif" alt="animated charmander" width={80} />
                         </span>
                     </div>
-                    <div class="flex flex-col flex-1 overflow-y-auto text-white">
+                    <div class="flex flex-col flex-1 overflow-y-auto text-white border-2 border-black">
                         <nav class="flex-1 px-2 py-4 bg-[#207394] border-t border-r border-white">
                             <a
                                 href="#"
@@ -57,6 +57,12 @@ function Dashboard() {
                                 class="flex items-center px-4 py-2 mt-2 hover:bg-[#084152]"
                             >
                                 Configuracion
+                            </a>
+                            <a
+                                href="#"
+                                className="absolute bottom-0 left-15 text-2xl"
+                            >
+                                Salir
                             </a>
                         </nav>
                     </div>
@@ -83,7 +89,7 @@ function Dashboard() {
                             </div>
                         </div>
                         <div className="grid grid-cols-2 gap-10 rounded-md bg-[#ee8329] p-5 m-3">
-                            <div className="rounded-md bg-[url(src/assets/pokedex.png)] bg-cover drop-shadow-xl/50 p-15">
+                            <div className="rounded-md bg-[#dc0a2d] bg-cover drop-shadow-xl/50 p-15">
                                 <Pokedex></Pokedex>
                             </div>
                             <div className="rounded-md bg-[#eede7b] drop-shadow-xl/50">
