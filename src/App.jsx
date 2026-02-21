@@ -13,7 +13,7 @@ function App() {
         <Routes>
           <Route path='/' element={<Login/>} />
           <Route path='/pokedex' element={<Dashboard/>} />
-          <Route path='*' element={<Navigate to='/login'/>} />
+          <Route path='*' element={<Navigate to='/'/>} />
         </Routes>
       </BrowserRouter>
   )
